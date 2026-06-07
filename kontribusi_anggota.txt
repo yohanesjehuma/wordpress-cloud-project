@@ -1,0 +1,21 @@
+Minggu 1 - Cloud Computing Project (Docker WordPress & MySQL)
+
+Anggota 1:
+- Melakukan setup Docker Compose untuk WordPress dan MySQL
+- Menjalankan container utama WordPress dan database
+
+Anggota 2:
+- Konfigurasi database MySQL (user, password, database name)
+- Membuat dan mengelola volume untuk penyimpanan database
+
+Anggota 3:
+- Melakukan instalasi WordPress melalui browser (localhost:8080)
+- Melakukan testing awal hingga dashboard WordPress dapat diakses
+
+Anggota 4:
+- Mengatur Docker network untuk komunikasi antar container
+- Monitoring container menggunakan perintah docker ps
+
+Anggota 5:
+- Mengambil screenshot proses instalasi dan dashboard WordPress
+- Menyusun dokumentasi awal project (folder dan laporan)
